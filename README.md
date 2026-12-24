@@ -1,41 +1,35 @@
-🚀 Aerothon Competition Projects
-Welcome to my GitHub! This repository (or profile section) showcases my contributions to the Aerothon competition, where I worked on a multidisciplinary UAV design and mission planning challenge. My work spanned across:
+<img src="docs/banner.png" alt="AeroTHON 2024 Drone: A quadcopter that finds a target and drops a parcel." width="100%">
 
-✈️ CFD (Computational Fluid Dynamics)
+Team Garuda's entry for **SAE AeroTHON 2024**: a drone named JASIG, designed to carry a 200 g parcel to a target and drop it, flown by hand or on its own.
 
-🛠 CAD Design
+<table>
+<tr>
+<td width="50%"><img src="CAD%20design%201.jfif" alt="CAD model of the quadcopter"></td>
+<td width="50%"><img src="CFD%20Ansys%202.jpeg" alt="Airflow simulation around the quadcopter"></td>
+</tr>
+<tr>
+<td align="center">CAD model</td>
+<td align="center">Airflow simulation</td>
+</tr>
+</table>
 
-📍 Mission Planner Integration
+## Requirements it was designed for
 
-🤖 Machine Learning
+| | |
+|---|---|
+| Type | Electric multirotor |
+| Take-off weight | Under 2 kg |
+| Payload | 200 g |
+| Radio range | At least 1 km |
 
-🔧 Project Roles and Contributions
-1. 🧪 Computational Fluid Dynamics (CFD)
-Conducted airflow simulations around UAV models using tools like ANSYS Fluent / OpenFOAM.
+## What's here
 
-Optimized aerodynamic surfaces for drag reduction and lift improvement.
+- **[Design report](Aerothon%20Final%20Final.pdf):** weight and thrust estimates, sizing, materials, stability, final specification, and the approach to autonomous flight, target detection and payload drop
+- **CAD:** the 3D model as a [STEP file](Assem2.STEP), plus renders
+- **Airflow:** simulation images around the frame
+- **[Mission Planner](Mission%20Planner%201.jfif):** the route planning setup
 
-Validated CFD results against design requirements for stability and performance.
 
-2. 🛩 CAD Design
-Designed and iterated 3D models of UAVs in SolidWorks / Fusion 360.
+---
 
-Focused on weight optimization, manufacturability, and modular design.
-
-Worked closely with CFD team to align physical design with simulation results.
-
-3. 🗺 Mission Planner
-Integrated UAV autopilot systems using Mission Planner and QGroundControl.
-
-Planned autonomous routes with GPS waypoints for different mission profiles.
-
-Tuned PID parameters and assisted in flight testing simulations.
-
-4. 🧠 Machine Learning
-Built ML models for:
-
-Obstacle detection / route optimization.
-
-Predictive analysis for battery usage and endurance.
-
-Used Python with scikit-learn, TensorFlow, and custom datasets generated from simulation and mission data.
+Built by [Saugnik Aich](https://github.com/saugnik) · [LinkedIn](https://www.linkedin.com/in/saugnik-aich-8a4323281/)
